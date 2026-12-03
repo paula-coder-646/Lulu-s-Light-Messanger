@@ -1,0 +1,44 @@
+### Footprint positions - created on 2026-12-03T19:07:36 ###
+### Printed by KiCad version 10.0.8
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val               Package                                           PosX       PosY       Rot  Side
+A1        Für_Lulu          Flipper_Zero_Angled                           111.3800  -110.0000    0.0000  top
+C1        0.1uF             C_0805_2012Metric_Pad1.18x1.45mm_HandSolder    98.9625   -96.0000    0.0000  top
+C2        0.1uF             C_0805_2012Metric_Pad1.18x1.45mm_HandSolder   104.8893   -96.0000    0.0000  top
+C3        0.1uF             C_0805_2012Metric_Pad1.18x1.45mm_HandSolder   110.8160   -96.0000    0.0000  top
+C4        0.1uF             C_0805_2012Metric_Pad1.18x1.45mm_HandSolder   116.7428   -96.0000    0.0000  top
+C5        0.1uF             C_0805_2012Metric_Pad1.18x1.45mm_HandSolder   122.6696   -96.0000    0.0000  top
+C6        0.1uF             C_0805_2012Metric_Pad1.18x1.45mm_HandSolder   128.5964   -96.0000    0.0000  top
+C7        0.1uF             C_0805_2012Metric_Pad1.18x1.45mm_HandSolder   134.5231   -96.0000    0.0000  top
+C8        0.1uF             C_0805_2012Metric_Pad1.18x1.45mm_HandSolder   140.4499   -96.0000    0.0000  top
+C9        0.1uF             C_0805_2012Metric_Pad1.18x1.45mm_HandSolder   152.4019   -96.0000    0.0000  top
+C10       0.1uF             C_0805_2012Metric_Pad1.18x1.45mm_HandSolder   158.3286   -96.0000    0.0000  top
+C11       0.1uF             C_0805_2012Metric_Pad1.18x1.45mm_HandSolder   164.2554   -96.0000    0.0000  top
+C12       0.1uF             C_0805_2012Metric_Pad1.18x1.45mm_HandSolder   170.1822   -96.0000    0.0000  top
+C13       0.1uF             C_0805_2012Metric_Pad1.18x1.45mm_HandSolder   176.1090   -96.0000    0.0000  top
+C14       0.1uF             C_0805_2012Metric_Pad1.18x1.45mm_HandSolder   182.0357   -96.0000    0.0000  top
+C15       0.1uF             C_0805_2012Metric_Pad1.18x1.45mm_HandSolder   187.9625   -96.0000    0.0000  top
+C16       0.1uF             C_0805_2012Metric_Pad1.18x1.45mm_HandSolder   193.7908   -96.0000    0.0000  top
+C17       0.01uF            C_0805_2012Metric_Pad1.18x1.45mm_HandSolder   134.2467  -104.0000    0.0000  top
+C18       0.01uF            C_0805_2012Metric_Pad1.18x1.45mm_HandSolder   139.0000  -104.0000    0.0000  top
+D1        SK6805SIDE-G-001  LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001         103.2011   -89.4400  180.0000  top
+D2        SK6805SIDE-G-001  LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001         108.9344   -89.4400  180.0000  top
+D3        SK6805SIDE-G-001  LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001         114.6677   -89.4400  180.0000  top
+D4        SK6805SIDE-G-001  LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001         120.4011   -89.4400  180.0000  top
+D5        SK6805SIDE-G-001  LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001         126.1344   -89.4400  180.0000  top
+D6        SK6805SIDE-G-001  LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001         131.8677   -89.4400  180.0000  top
+D7        SK6805SIDE-G-001  LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001         137.6011   -89.4400  180.0000  top
+D8        SK6805SIDE-G-001  LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001         143.3344   -89.4400  180.0000  top
+D9        SK6805SIDE-G-001  LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001         149.0677   -89.4400  180.0000  top
+D10       SK6805SIDE-G-001  LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001         154.8011   -89.4400  180.0000  top
+D11       SK6805SIDE-G-001  LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001         160.5344   -89.4400  180.0000  top
+D12       SK6805SIDE-G-001  LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001         166.2677   -89.4400  180.0000  top
+D13       SK6805SIDE-G-001  LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001         172.0011   -89.4400  180.0000  top
+D14       SK6805SIDE-G-001  LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001         177.7344   -89.4400  180.0000  top
+D15       SK6805SIDE-G-001  LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001         183.4677   -89.4400  180.0000  top
+D16       SK6805SIDE-G-001  LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001         189.2011   -89.4400  180.0000  top
+R1        4.7K              R_0805_2012Metric_Pad1.20x1.40mm_HandSolder   153.5000  -104.0000    0.0000  top
+R2        4.7K              R_0805_2012Metric_Pad1.20x1.40mm_HandSolder   159.0000  -104.0000    0.0000  top
+U2        LIS2DE12          LGA-12_2x2mm_P0.5mm                           145.7500  -104.2500    0.0000  top
+## End

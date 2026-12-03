@@ -1,0 +1,7 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"A1";"Flipper_Zero_Angled";1;"Für Lulu";;;
+2;"C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16";"C_0805_2012Metric_Pad1.18x1.45mm_HandSolder";16;"0.1uF";;;
+3;"C17, C18";"C_0805_2012Metric_Pad1.18x1.45mm_HandSolder";2;"0.01uF";;;
+4;"D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16";"LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001";16;"SK6805SIDE-G-001";;;
+5;"R1, R2";"R_0805_2012Metric_Pad1.20x1.40mm_HandSolder";2;"4.7K";;;
+6;"U2";"LGA-12_2x2mm_P0.5mm";1;"LIS2DE12";;;
