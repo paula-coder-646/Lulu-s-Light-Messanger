@@ -16,7 +16,7 @@ The Main Features are:
 
 ---
 
-## 📦 Bill of Materials (BOM)
+##  Component Details
 
 | Designator | Qty | Value / Part | Footprint | LCSC Part # | Notes |
 | :--- | :---: | :--- | :--- | :--- | :--- |
@@ -29,7 +29,7 @@ The Main Features are:
 
 ---
 
-## 👨🏻‍💻👨🏽‍🏭 Assembly Guide (Semi-Kit)
+## Assembly Guide (Semi-Kit)
 
 If you picked up one of the **40C3 Semi-Kits**, `U2` (the tiny `LIS2DE12` accelerometer) is already pre-soldered for you!
 
@@ -40,7 +40,7 @@ If you picked up one of the **40C3 Semi-Kits**, `U2` (the tiny `LIS2DE12` accele
 
 ---
 
-## 💻 Firmware / App
+## Firmware / App
 
 This board is designed to be compatible with the **LightMessenger** app for Flipper Zero.  
 Check out the original repository for firmware, usage instructions, and compatible apps:
@@ -55,6 +55,6 @@ Check out the original repository for firmware, usage instructions, and compatib
 
 ---
 
-## 📄 License
+## License
 
 This project is open-source hardware. Feel free to remix, build, and share!  
